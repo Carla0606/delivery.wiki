@@ -15,4 +15,19 @@ Este projeto tem como finalidade suprir a necessidade de controle de gasto desne
 
 Este documento descreve os detalhes sobre as características do  software da hamburgueria a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 
-## 2. Posição
+## 2. Posição.
+
+## Instrução do problema.
+
+   |O problema seria  | dificuldade no controle gerenciamento de perdidos.|
+
+     que afeta ,o dono ,o cliente e atendente.
+
+     cujo impacto é atraso nos pedidos,a dificultade nas entregras.
+
+     e uma boa solução seria um controle dos perdidos e das entregras.
+
+##   Instrução de posição do produto.
+
+      Para  O dono da hamburgueria e cliente.
+       o(a)   hamburgueria X é uma aplicação web
