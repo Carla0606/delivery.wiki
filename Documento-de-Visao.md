@@ -17,17 +17,17 @@ Este documento descreve os detalhes sobre as características do  software da ha
 
 ## 2. Posição.
 
-## Instrução do problema.
+## 2.2 Instrução do problema.
 
-   |O problema seria  | dificuldade no controle gerenciamento de perdidos.|
+| O problema seria|dificuldade no controle gerenciamento de pedidos.|
+| --- | --- |
+|  que afeta|o dono , cliente e atendente.|
+| cujo impacto é|atraso nos pedidos,a dificultade nas entregras.|
+| Uma boa solução seria|um controle dos pedidos e das entregas. |
 
-     que afeta ,o dono ,o cliente e atendente.
 
-     cujo impacto é atraso nos pedidos,a dificultade nas entregras.
+## 2.3 Instrução de posição do produto.
+| Para       | O dono da Hamburgueria e o cliente. |
+| O(a)       | Hamburgueria é uma aplicação web.   |
+| git status | List all new or modified files|
 
-     e uma boa solução seria um controle dos perdidos e das entregras.
-
-##   Instrução de posição do produto.
-
-      Para  O dono da hamburgueria e cliente.
-       o(a)   hamburgueria X é uma aplicação web
